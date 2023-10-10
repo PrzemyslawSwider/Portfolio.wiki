@@ -14,11 +14,10 @@ My name is Przemysław Świder. Recently I have started to interest of software 
 * SCRUM Basics
 * HTML, CSS - in progress
 # 🥇 Certificates
-* "Kurs Git dla początkujących" Udemy
+* GIT od podstaw dla każdego - Udemy
 * "Podstawy SCRUM, Agile, Teoria, Praktyka, Certyfikacja" Udemy
 # 🖋️Courses
 * Tester manualny - Dobrekursy.it
-* GIT od podstaw dla każdego - Udemy
 # 📚 Books
 * Radosław Smiglin "Zawód tester"
 * Ben Forta "SQL w mgnieniu oka"
