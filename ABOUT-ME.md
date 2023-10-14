@@ -1,7 +1,7 @@
 # 📗Portfolio
 My Tester's Portfolio
 # 📖About me
-My name is Przemysław Świder. Recently I have started to interest of software testing. My goal is to develop testing knowledge and technical skills. On this site I would like to share my all gained experience from personal studies and researches.
+My name is Przemysław Świder. Recently I have started to be interested of software testing. My goal is to develop testing knowledge and technical skills. On this site I would like to share all my gained experience from personal studies and research.
 # 🛠️ Tools
 * Jira
 * MSSQL , MySQL
