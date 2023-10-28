@@ -79,6 +79,7 @@ Interfejs aplikacji jest dość przejrzysty i czytelny. Wyszukiwarka, odnośnik 
   - Skrypt powiększania zdjęć na stronie głównej ładuje się bardzo długo.
   > Powiększenie tylko fragmentu zdjęcia.
 
+
   - Strzałki służące do przeglądania produktów przekierowują na początek strony.
 
   - Możliwość zapisu do newslettera poprzez wpisanie jednego znaku w polu 'email'.
@@ -90,7 +91,9 @@ Interfejs aplikacji jest dość przejrzysty i czytelny. Wyszukiwarka, odnośnik 
 
  **MOST WANTED:**
 
-  - Po przejściu do zakładki 'Most wanted' logo strony zmienia położenie przesuwając się w prawo.
+  - Po przejściu do zakładki 'Most wanted' logo strony zmienia położenie przesuwając się w prawo:
+![tekst alternatywny](https://live.staticflickr.com/65535/53292275625_aee6878fca_z.jpg)
+
   - Sortowanie po cenie nie działa.
   - Po wyświetleniu zdjęcia nie działa dodatkowe powiększenie oraz wyjście z powiększenia poprzez button 'x'.
 
@@ -115,6 +118,7 @@ Interfejs aplikacji jest dość przejrzysty i czytelny. Wyszukiwarka, odnośnik 
 
   - Po jednorazowej zmianie ilości w koszyku, brak możliwości ponownej zmiany ilości, w którymkolwiek z produktów.
   > Pomaga dopiero odświeżenie strony.
+
 
   - Niedziałający button 'X' do usuwania produktów z koszyka.
 
