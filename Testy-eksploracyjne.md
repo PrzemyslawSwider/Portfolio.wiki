@@ -77,7 +77,7 @@ Interfejs aplikacji jest dość przejrzysty i czytelny. Wyszukiwarka, odnośnik 
   - Kliknięcie w button 'Shop now' przenosi do nieistniejącej strony.
 
   - Skrypt powiększania zdjęć na stronie głównej ładuje się bardzo długo.
-  > Powiększenie tylko fragmentu zdjęcia.
+   > Powiększenie tylko fragmentu zdjęcia.
 
 
   - Strzałki służące do przeglądania produktów przekierowują na początek strony.
@@ -117,7 +117,7 @@ Interfejs aplikacji jest dość przejrzysty i czytelny. Wyszukiwarka, odnośnik 
   - Nie responsywny button 'Apply coupon'.
 
   - Po jednorazowej zmianie ilości w koszyku, brak możliwości ponownej zmiany ilości, w którymkolwiek z produktów.
-  > Pomaga dopiero odświeżenie strony.
+   > Pomaga dopiero odświeżenie strony.
 
 
   - Niedziałający button 'X' do usuwania produktów z koszyka.
