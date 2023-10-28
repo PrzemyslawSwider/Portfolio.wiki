@@ -11,53 +11,53 @@ Witryna jest aplikacją testową przeznaczoną do ćwiczenia umiejętności test
 
 * Rejestracja konta
 
-* Logowanie istniejącego użytkownika
+* Logowanie istniejącego użytkownika.
 
-* Opcja zapamiętania danych do logowania
+* Opcja zapamiętania danych do logowania.
 
-* Przypomnienie hasła
+* Przypomnienie hasła.
 
-* Powrót do strony głównej przez nagłówek/logo
+* Powrót do strony głównej przez nagłówek/logo.
 
-* Wyszukiwanie - wyszukiwarka produktów z polem tekstowym do wypełnienia
+* Wyszukiwanie - wyszukiwarka produktów z polem tekstowym do wypełnienia.
 
-* Wyszukiwanie produktów według kategorii - lista rozwijana
+* Wyszukiwanie produktów według kategorii - lista rozwijana.
 
-* Wyszukiwanie najpopularniejszych produktów - podstrona z najpopularniejszymi produktami
+* Wyszukiwanie najpopularniejszych produktów - podstrona z najpopularniejszymi produktami.
 
-* Kontakt z administracją witryny poprzez zakładkę 'contact'
+* Kontakt z administracją witryny poprzez zakładkę 'contact'.
 
-* Tagi przy produktach - przekierowanie do innych artykułów oznaczonych tagami
+* Tagi przy produktach - przekierowanie do innych artykułów oznaczonych tagami.
 
-* Buttony 'Buy Now' i 'Shop Now' przekierowujące bezpośrednio do produktów
+* Buttony 'Buy Now' i 'Shop Now' przekierowujące bezpośrednio do produktów.
 
-* Dodanie produktu do koszyka
+* Dodanie produktu do koszyka.
 
-* Wybór ilości produktów dodawanych do koszyka
+* Wybór ilości produktów dodawanych do koszyka.
 
-* Wyświetlenie koszyka produktów
+* Wyświetlenie koszyka produktów.
 
-* Zmiana ilości poszczególnych produktów w koszyku
+* Zmiana ilości poszczególnych produktów w koszyku.
 
-* Usuwanie produktów z koszyka
+* Usuwanie produktów z koszyka.
 
-* Aktualizacja koszyka po zmianie ilości poszczególnych produktów
+* Aktualizacja koszyka po zmianie ilości poszczególnych produktów.
 
-* Opcja wpisania kuponu zniżkowego
+* Opcja wpisania kuponu zniżkowego.
 
-* Obliczanie opłaty za dostawę według kraju ,regionu, kodu pocztowego
+* Obliczanie opłaty za dostawę według kraju ,regionu, kodu pocztowego.
 
-* Sumowanie kosztów / końcowa cena do zapłaty
+* Sumowanie kosztów / końcowa cena do zapłaty.
 
-* Przekierowanie do podsumowania zamówienia
+* Przekierowanie do podsumowania zamówienia.
 
-* Dane kontaktowe - wypełnienie pól wymaganych do złożenia zamówienia
+* Dane kontaktowe - wypełnienie pól wymaganych do złożenia zamówienia.
 
-* Zmiana adresu dostawy - możliwość podania innego adresu do dostawy
+* Zmiana adresu dostawy - możliwość podania innego adresu do dostawy.
 
-* Stworzenie konta w podsumowaniu - możliwość jednoczesnej rejestracji użytkownika przy zakupie
+* Stworzenie konta w podsumowaniu - możliwość jednoczesnej rejestracji użytkownika przy zakupie.
 
-* Złożenie/finalizacja zamówienia
+* Złożenie/finalizacja zamówienia.
 
  ## 📌 Ocena interfejsu i intuicyjności
 
@@ -67,12 +67,64 @@ Interfejs aplikacji jest dość przejrzysty i czytelny. Wyszukiwarka, odnośnik 
 
  ## 📌 Błędy w aplikacji
 
+ **Strona główna:**
+
+  - Nieprawidłowo wyświetlane zdjęcia: 
+  ![tekst alternatywny](https://flic.kr/p/2pceGMj)
+
+  - Nie można wejść w opis produktu po kliknięciu w zdjęcie.
+
+  - Kliknięcie w button 'Shop now' przenosi do nieistniejącej strony.
+
+  - Skrypt powiększania zdjęć na stronie głównej ładuje się bardzo długo.
+  > Powiększenie tylko fragmentu zdjęcia.
+
+  - Strzałki służące do przeglądania produktów przekierowują na początek strony.
+
+  - Możliwość zapisu do newslettera poprzez wpisanie jednego znaku w polu 'email'.
+
+ **Panel klienta:**
+
+  - Możliwość wielokrotnej rejestracji na tego samego maila.
+
+
  **MOST WANTED:**
+
   - Po przejściu do zakładki 'Most wanted' logo strony zmienia położenie przesuwając się w prawo.
+  - Sortowanie po cenie nie działa.
+  - Po wyświetleniu zdjęcia nie działa dodatkowe powiększenie oraz wyjście z powiększenia poprzez button 'x'.
+
+ **CATEGORIES:**
+
+  - Literówka "CATERGRIES" zamiast "CATEGORIES".
+
+  - Większość zdjęć z zakładki 'ALL' nie jest widoczna.
+
+  - W kategorii 'Shoes' wyświetlają się również bluzy.
+
+ **ABOUT US:**
+	
+  - Nie ma możliwości wysłania maila po wpisaniu prawidłowych danych.
 
 
+ **Koszyk produktów:**
 
+  - Zmiana ilości produktów przez przyciski '+' i '-' nie działa, wyłącznie wpisywanie ręczne.
 
+  - Nie responsywny button 'Apply coupon'.
+
+  - Po jednorazowej zmianie ilości w koszyku, brak możliwości ponownej zmiany ilości, w którymkolwiek z produktów.
+  > Pomaga dopiero odświeżenie strony.
+
+  - Niedziałający button 'X' do usuwania produktów z koszyka.
+
+  - Znak „x” jest przesunięty w dół, względem pomarańczowego tła.
+
+  - Po aktualizacja produktów w koszyku do liczby 4-cyfrowej, wartość ta, nie jest w całości wyświetlana w polu "Quantity".
+
+ **BLOG:**
+
+  - Na stronie widnieją trzy pola wyszukiwania
 
 
 
