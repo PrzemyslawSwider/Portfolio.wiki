@@ -62,12 +62,14 @@ Witryna jest aplikacją testową przeznaczoną do ćwiczenia umiejętności test
  ## 📌 Ocena interfejsu i intuicyjności
 
 Interfejs aplikacji jest dość przejrzysty i czytelny. Wyszukiwarka, odnośnik do panelu logowania oraz koszyk produktów znajdują się w nagłówku strony, więc można je znaleźć intuicyjnie po wejściu na stronę.
+
   Logo znajduje się w lewym rogu , jednak zmienia swoje położenie po przejściu do innej zakładki. Logo jest też dosyć małe jak na tytuł strony, a zarazem odnośnik do widoku głównego. Pod zdjęciem głównym znajdują się dane kontaktowe do sklepu, informacje o dostawie oraz lokalizacja siedziby firmy. Dane teleadresowe powinny być umieszczane w stopce strony. Kolory buttonów "add to card" różnią się w zależności od produktów , można by dokonać zmian ujednolicając je. Nie wszystkie zdjęcia na stronie wyświetlają się prawidłowo , co sprawia wrażenie bardziej strony w budowie ,niż gotowej aplikacji sklepu internetowego.
 
  ## 📌 Błędy w aplikacji
 
  **MOST WANTED:**
   - Po przejściu do zakładki 'Most wanted' logo strony zmienia położenie przesuwając się w prawo.
+
 
 
 
