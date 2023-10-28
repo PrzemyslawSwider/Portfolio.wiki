@@ -82,3 +82,4 @@ Interfejs aplikacji jest dość przejrzysty i czytelny. Wyszukiwarka, odnośnik 
 
 
 
+
