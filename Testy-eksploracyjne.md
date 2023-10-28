@@ -70,7 +70,7 @@ Interfejs aplikacji jest dość przejrzysty i czytelny. Wyszukiwarka, odnośnik 
  **Strona główna:**
 
   - Nieprawidłowo wyświetlane zdjęcia: 
-  ![tekst alternatywny](https://flic.kr/p/2pceGMj)
+  ![tekst alternatywny](https://live.staticflickr.com/65535/53292053308_33d2fb25a9_z.jpg)
 
   - Nie można wejść w opis produktu po kliknięciu w zdjęcie.
 
