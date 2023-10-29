@@ -26,6 +26,6 @@ My name is Przemysław Świder. Recently I have started to be interested of soft
 * Testowanie oprogramowania - Materiały | Porady
 * Praca w IT dla Stażystów i Juniorów (IT Jobs for Intern/Junior) POLSKA
 # 📑My Test Documentation
-* Testing self-made page about Gdańsk: https://docs.google.com/spreadsheets/d/1dr2OqtuiWzkbCKvlYIAtcpXQSkXbtpxCPBhUjyMZq8A/edit#gid=0 
+* Test of self-made page about Gdańsk: https://docs.google.com/spreadsheets/d/1dr2OqtuiWzkbCKvlYIAtcpXQSkXbtpxCPBhUjyMZq8A/edit#gid=0 
 
 
