@@ -9,7 +9,7 @@ Stworzenie przykładowej tabeli przechowującej dane o pracownikach (imię, nazw
 -- Tworzenie tabeli Pracownicy
 ----------------------------------------------------------------------------------
 
-CREATE TABLE Pracownicy
+<code>CREATE TABLE Pracownicy
 (
 prac_id NCHAR(3) NOT NULL PRIMARY KEY,
 prac_imie NCHAR(20) NOT NULL,
@@ -19,7 +19,7 @@ prac_wynagrodzenie_brutto NCHAR(10) NOT NULL,
 prac_zatrudnienie DATE NOT NULL,
 prac_zwolnienie DATE NULL,
 
-);
+);</code>
 
 ----------------------------------------------------------------------------------
 -- Wypełnienie tabeli Pracownicy
