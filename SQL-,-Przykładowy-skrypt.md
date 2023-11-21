@@ -64,8 +64,8 @@ WHERE prac_zwolnienie IS NULL ;</code>
 AS
 SELECT (DATEPART(yy, prac_zatrudnienie)) as Rok_zatrudnienia, COUNT(*) as liczba_zatrudnionych
 FROM Pracownicy
-Group BY prac_zatrudnienie */
+Group BY prac_zatrudnienie </code>
 
-SELECT rok_zatrudnienia, COUNT(*) as Zatrudnieni
+<code>SELECT rok_zatrudnienia, COUNT(*) as Zatrudnieni
 FROM Liczba_zatrudnionych_w_danym_roku
 GROUP BY rok_zatrudnienia ;</code>
