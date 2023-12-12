@@ -168,22 +168,22 @@ ALTER TABLE [dbo].[Zamowienia] CHECK CONSTRAINT [FK_Zamowienia_TypPlatnosci]
 </code>
 
 # 📌Przykładowe operacje:
-* W przypadku nagłego braku produktu u wytwórcy uzyskanie kontaktu do poszczególnych klientów, którzy dany produkt zamówili :
+*W przypadku nagłego braku produktu u wytwórcy uzyskanie kontaktu do poszczególnych klientów, którzy dany produkt zamówili :
 ![Zapytanie zagnieżdżone](https://live.staticflickr.com/65535/53390909585_3c4170bb27_o.jpg)
 
 
-* Sprawdzenie ilości produktów w zamówieniu do jego skompletowania:
+*Sprawdzenie ilości produktów w zamówieniu do jego skompletowania:
 ![Select](https://live.staticflickr.com/65535/53390659998_3e1e27ae87_o.jpg)
 
 
-* Zapytanie zliczające liczbę zamówień złożonych przez każdego z klientów (zapytanie z wykorzystaniem aliasów):
+*Zapytanie zliczające liczbę zamówień złożonych przez każdego z klientów (zapytanie z wykorzystaniem aliasów):
 ![Alias](https://live.staticflickr.com/65535/53392847216_382096f32d_o.jpg)
 
 
-* Widok do zliczenia łącznej wartości zamówienia:
+*Widok do zliczenia łącznej wartości zamówienia:
 ![Widok](https://live.staticflickr.com/65535/53390472476_1144c23664_o.jpg)
 
-* Trigger zamieniający litery na wielkie przy aktualizacji osoby kontaktowej:
+*Trigger zamieniający litery na wielkie przy aktualizacji osoby kontaktowej:
 
 <code>
 CREATE TRIGGER Klient_kontakt
