@@ -1,6 +1,6 @@
 ## Środowisko:
-Windows 11 Home x64
-Microsoft SQL Server Management Studio 19
+* Windows 11 Home x64
+* Microsoft SQL Server Management Studio 19
 
 
 
