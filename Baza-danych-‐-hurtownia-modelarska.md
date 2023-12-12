@@ -4,7 +4,7 @@ Microsoft SQL Server Management Studio 19
 
 
 
-#📌Tworzenie tabel i definiowanie kluczy głównych:
+# 📌Tworzenie tabel i definiowanie kluczy głównych:
 
 <code>
 CREATE TABLE [dbo].[Adresy](
@@ -15,8 +15,8 @@ CREATE TABLE [dbo].[Adresy](
 	[kl_kraj] [varchar](50) NULL,
 	[kl_ulica] [varchar](20) NULL,
  CONSTRAINT [PK_Adresy] PRIMARY KEY CLUSTERED 
-
-
+</code>
+<code>
 CREATE TABLE [dbo].[ElementyZamowienia](
 	[zam_numer] [int] NOT NULL,
 	[zam_element] [int] NOT NULL,
@@ -24,8 +24,8 @@ CREATE TABLE [dbo].[ElementyZamowienia](
 	[ilosc] [int] NOT NULL,
 	[cena_elem] [decimal](8, 2) NOT NULL,
  CONSTRAINT [PK_ElementyZamowienia] PRIMARY KEY CLUSTERED 
-
-
+</code>
+<code>
 CREATE TABLE [dbo].[Klienci](
 	[kl_id] [varchar](10) NOT NULL,
 	[kl_nazwa] [varchar](50) NOT NULL,
@@ -33,8 +33,8 @@ CREATE TABLE [dbo].[Klienci](
 	[kl_kontakt] [varchar](50) NULL,
 	[kl_email] [varchar](255) NULL,
  CONSTRAINT [PK_Klienci] PRIMARY KEY CLUSTERED 
-
-
+</code>
+<code>
 CREATE TABLE [dbo].[Produkty](
 	[prod_id] [varchar](10) NOT NULL,
 	[wyt_id] [varchar](10) NOT NULL,
@@ -42,14 +42,14 @@ CREATE TABLE [dbo].[Produkty](
 	[prod_cena] [decimal](8, 2) NOT NULL,
 	[prod_opis] [nvarchar](1000) NULL,
  CONSTRAINT [PK_Produkty] PRIMARY KEY CLUSTERED 
-
-
+</code>
+<code>
 CREATE TABLE [dbo].[TypPlatnosci](
 	[typ_platnosci_id] [varchar](10) NOT NULL,
 	[typ_platnosci] [varchar](50) NOT NULL,
  CONSTRAINT [PK_TypPlatnosci] PRIMARY KEY CLUSTERED 
-
-
+</code>
+<code>
 CREATE TABLE [dbo].[Wytworcy](
 	[wyt_id] [varchar](10) NOT NULL,
 	[kategoria_wyt_id] [varchar](10) NOT NULL,
@@ -60,14 +60,14 @@ CREATE TABLE [dbo].[Wytworcy](
 	[wyt_kod] [varchar](10) NULL,
 	[wyt_kraj] [varchar](50) NULL,
  CONSTRAINT [PK_Wytworcy] PRIMARY KEY CLUSTERED 
-
-
+</code>
+<code>
 CREATE TABLE [dbo].[WytworcyKategorie](
 	[kategoria_wyt_id] [varchar](10) NOT NULL,
 	[kategoria_nazwa] [varchar](50) NOT NULL,
  CONSTRAINT [PK_WytworcyKategorie] PRIMARY KEY CLUSTERED 
-
-
+</code>
+<code>
 CREATE TABLE [dbo].[Zamowienia](
 	[zam_numer] [int] NOT NULL,
 	[zam_data] [datetime] NOT NULL,
@@ -75,7 +75,7 @@ CREATE TABLE [dbo].[Zamowienia](
 	[typ_platnosci_id] [varchar](10) NOT NULL,
  CONSTRAINT [PK_Zamowienia] PRIMARY KEY CLUSTERED 
 </code>
-
+<code>
 ![Diagram](https://live.staticflickr.com/65535/53390780834_eb5af3269a_o.jpg)
 
 * Tabela Klienci zawiera zbiór klientów ( w tym przypadku sklepów detalicznych) z oddzielną powiązaną tabelą na dane teleadresowe.
@@ -84,8 +84,8 @@ CREATE TABLE [dbo].[Zamowienia](
 * Tabela Zamowienia przechowuje zamówienia klienta ( ale nie konkretne elementy) Powiązana tabela TypPlatnosci  określa rodzaj płatności.
 * Tabela ElementyZamowienia przechowuje listy elementów wchodzących w skład poszczególnych zamówień.
 
-#📌Wypełnienie tabel:
 
+# 📌Wypełnienie tabel:
 <code>
 INSERT [dbo].[Adresy] ([kl_adres_id], [kl_miasto], [kl_woj], [kl_kod], [kl_kraj], [kl_ulica]) VALUES (N' Monterów', N'Warszawa', N'MAZ', N' 00-281', N'Polska', N' Monterów 12')
 INSERT [dbo].[Adresy] ([kl_adres_id], [kl_miasto], [kl_woj], [kl_kod], [kl_kraj], [kl_ulica]) VALUES (N'Jednorożca', N'Gdańsk', N'POM', N'81-299', N'Polska', N'Jednorożca 1')
@@ -142,8 +142,7 @@ INSERT [dbo].[Zamowienia] ([zam_numer], [zam_data], [kl_id], [typ_platnosci_id])
 INSERT [dbo].[Zamowienia] ([zam_numer], [zam_data], [kl_id], [typ_platnosci_id]) VALUES (20009, CAST(N'2018-11-29 00:00:00.000' AS DateTime), N'1001', N'ODB')
 </code>
 
-#📌Definiowanie kluczy obcych:
-
+# 📌Definiowanie kluczy obcych:
 <code>
 ALTER TABLE [dbo].[ElementyZamowienia]  WITH CHECK ADD  CONSTRAINT [FK_ElementyZamowienia_Produkty] FOREIGN KEY([prod_id])
 REFERENCES [dbo].[Produkty] ([prod_id])
@@ -168,8 +167,7 @@ REFERENCES [dbo].[TypPlatnosci] ([typ_platnosci_id])
 ALTER TABLE [dbo].[Zamowienia] CHECK CONSTRAINT [FK_Zamowienia_TypPlatnosci]
 </code>
 
-#📌Przykładowe operacje:
-
+# 📌Przykładowe operacje:
 * W przypadku nagłego braku produktu u wytwórcy uzyskanie kontaktu do poszczególnych klientów, którzy dany produkt zamówili :
 ![Zapytanie zagnieżdżone](https://live.staticflickr.com/65535/53390909585_3c4170bb27_o.jpg)
 
